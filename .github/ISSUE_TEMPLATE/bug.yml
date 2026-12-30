@@ -1,0 +1,44 @@
+name: "Report a bug · 回報錯誤"
+description: "Something broke, sounded wrong, or stopped your quest."
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "English or 繁體中文 welcome. Reports are public. Remove private details from screenshots. 請勿貼出個資。"
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Where did it happen? · 發生位置"
+      options:
+        - Tutorial or shop
+        - Dojo or lesson progress
+        - Pronunciation or Sound Lab
+        - Battle or parry
+        - Village or quest
+        - Music or sound effects
+        - Saving, installation or offline play
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "What did you do and what happened? · 操作與實際結果"
+      description: "For audio issues, include the symbol or spell and whether you could replay it."
+      placeholder: "I opened Sound Lab, tapped ㄦ twice and heard..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect? · 預期結果"
+  - type: input
+    id: device
+    attributes:
+      label: "Device and browser · 裝置和瀏覽器"
+      placeholder: "iPhone / Safari, Android / Chrome, or desktop / Firefox"
+  - type: input
+    id: build
+    attributes:
+      label: "Game version, if known · 遊戲版本（選填）"
+      description: "Look at the bottom of Quests."
