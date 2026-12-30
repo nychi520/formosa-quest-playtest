@@ -1,0 +1,27 @@
+name: "Playtest feedback · 試玩心得與建議"
+description: "Tell us what felt fun, confusing, or hard to hear."
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: "English or 繁體中文 welcome. Reports are public. 請勿貼出個資。"
+  - type: textarea
+    id: moment
+    attributes:
+      label: "Which moment stood out? · 哪裡有趣或容易卡住？"
+      placeholder: "After the first Dojo lesson I wanted to..."
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What would make it better? · 改善建議"
+  - type: dropdown
+    id: pace
+    attributes:
+      label: "How did the pace feel? · 遊戲節奏"
+      options:
+        - Too slow
+        - About right
+        - Too fast
+        - It varied
