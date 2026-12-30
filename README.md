@@ -4,15 +4,15 @@
 
 Help Mei bring the lights back to Taipei’s night market. Learn the sounds of Taiwan Mandarin, cast spells with Zhuyin, and take on the Temple Lion. No Mandarin experience or game account needed.
 
-### Taipei playtest · v2.7.0
+### Taipei playtest · v2.8.0
 
-1. Choose **New Game** and an empty slot. Tell Mei why you want to travel, then **Walk to Mei**. Listen to four sounds and start your trial.
-2. Choose **Show Mei → Protect the market!** In battle, choose **SPELL** and tap ㄅ and ㄚ. Check what you found before confirming the battle results. Each new track gets its own celebration. You can play it again in **Codex → Music Box**.
-3. Follow Mei to the Weapon Shop. Ask Kai about your first weapon. Tap **See the price** to check what you’ll have left. **Buy & Equip** puts it on right away.
-4. Meet Guildmaster Chen. You can ask about the job or think it over. To return later, talk to Mei in the square. Choose a name and **Sign the register**.
-5. Stay in the village to learn all 37 sounds over nine short lessons. Tap **Take a break** anytime and find Mei to resume. After lesson three, **Finish the rest later** lets you take the remaining lessons later. Practice casting with tones before you say goodbye.
-6. At the gate, choose **Begin in English** or **Begin with Mandarin + Zhuyin**. Switch freely with **EN** or **注音**. Defeat the Lantern Wisp to open Elephant Mountain. Replay directions in the mist as often as you like. Wrong turns cost nothing.
-7. Explore the shelter and summit. **Quests** can guide you back to the story. Return for the Lantern Festival and see what Mei remembers.
+1. Choose **New Game** and an empty slot. Tell Mei why you want to travel and choose **Learn to walk**. Follow the glowing arrows or tap the ground. Walk up to Mei under the gold **!** and tap **Talk**. **Places** and **Quests** show directions during the prologue.
+2. Tap each sound for a recording and a speaking tip. Let each clip finish or use **Play all**, then choose **Start trial**. After each lesson, tap the speaker to hear the whole word.
+3. Choose **Show Mei → Protect the market!** In battle, choose **SPELL** and tap ㄅ and ㄚ. Check your rewards before you confirm. Find your new music in **Codex → Music Box**.
+4. Walk to the Weapon Shop and tap **Enter**. Walk up to the counter and tap **Talk**. Ask Kai about your first weapon. Choose **See the price**, then **Buy & Equip**. Walk to the door and tap **Exit**.
+5. Find Uncle Lin at the tea stand. Follow the marker between lessons to learn all **37 sounds** from four villagers. If you stop, **Continue** picks up your progress. Finish all nine trials and practice a spell with tones.
+6. Meet Guildmaster Chen at the Dojo. Ask about the job or think it over. When you’re ready, choose your name and **Sign the register**. Visit Uncle Lin and Auntie Yu, then meet Mei at the east gate.
+7. Choose **Begin in English** or **Begin with Mandarin + Zhuyin**. Switch freely with **EN** or **注音**. Defeat the Lantern Wisp, explore Elephant Mountain and return for the Lantern Festival.
 
 ### Title screen and memories
 
@@ -43,7 +43,7 @@ GitHub requires a sign-in to post. Reports and attachments are public. Crop out 
 
 ### 台灣玩家也歡迎試玩
 
-[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。點 Memories 可看最近使用角色的七張回憶插畫與短文的收集進度。遊戲中點左上角標題可返回首頁。戰後確認戰利品，再跟著小美到武器店。和陳會長登記後，可以在村裡完成九課共 37 個注音，再跟村民道別。第三課後也可選擇稍後補學。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。可用繁體中文回報。若發現發音有問題，請附上注音符號、裝置和瀏覽器。若卡在任務，請描述最後按了什麼、原本預期會發生什麼。
+[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。點 Memories 可看最近使用角色的七張回憶插畫與短文的收集進度。遊戲中點左上角標題可返回首頁。序章選 Learn to walk，跟著發亮的方向鍵移動，走近村民再按 Talk。點每個注音可以看發音提示。學完九課共 37 個音、練習聲調後，到道館找陳會長加入公會，再跟村民道別。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。可用繁體中文回報。若發現發音有問題，請附上注音符號、裝置和瀏覽器。若卡在任務，請描述最後按了什麼、原本預期會發生什麼。
 
 [回報錯誤](https://github.com/nychi520/formosa-quest-playtest/issues/new?template=bug.yml) · [提供建議](https://github.com/nychi520/formosa-quest-playtest/issues/new?template=feedback.yml) · [查看已回報的問題](https://github.com/nychi520/formosa-quest-playtest/issues)
 
