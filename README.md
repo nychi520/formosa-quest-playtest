@@ -4,18 +4,20 @@
 
 Help Mei bring the lights back to Taipei’s night market. Learn the sounds of Taiwan Mandarin, cast spells with Zhuyin, and take on the Temple Lion. No Mandarin experience or game account needed.
 
-### Taipei playtest · v2.5.0
+### Taipei playtest · v2.6.0
 
-1. Select **New Game** and an empty slot. Choose **I’ll help!** and follow Mei. Tap all four sounds, then start the trial.
-2. In the tutorial, choose **SPELL** and tap ㄅ and ㄚ. Visit the Weapon Shop and buy the Night Market Slides.
-3. Confirm your name and tap **Become an adventurer**. You can explore right away. The game now shows Traditional Chinese with Zhuyin above or beside each character. Tap **EN** for English and **注音** to switch back. Translation is free.
-4. Meet the locals, ask about prices or take a side quest. You can always come back later. To continue the story, finish **Tea stand** and **Lantern lane** at the Dojo, then head for the Lantern Wisp.
+1. Select **New Game** and an empty slot to see the new prologue. Choose what you want out of adventuring, then **Walk to Mei**. Tap all four sounds and start the trial.
+2. Choose **Show Mei → Protect the market!** In the first battle, choose **SPELL** and tap ㄅ and ㄚ. Visit the Weapon Shop and buy the Night Market Slides.
+3. Meet Guildmaster Chen. You can ask about the job or think it over. To come back later, talk to Mei in the square. Choose a name, **Sign the register**, and say goodbye at the gate.
+4. **Begin Chapter 1** takes you onto the Lantern Trail. Traditional Chinese now comes with Zhuyin. Tap **EN** for English and **注音** to switch back. Translation is free.
+5. Finish **Tea stand** and **Lantern lane** at the Dojo. Beat the Lantern Wisp to open Elephant Mountain. Follow the voice in the mist. Replay directions as often as you like. A wrong turn costs nothing.
+6. Explore the trail shelter and the summit. **Quests** can guide you back to the story. Return to Taipei for the Lantern Festival and see what Mei remembers.
 
 ### Title screen and memories
 
 - **Continue** resumes your last character. **Load Game** lets you choose between three save slots. Your previous playtest save is in slot 1 on the same browser and device.
 - To replay from level 1, choose **New Game** and an empty slot. If all slots are full, replacing a character requires confirmation.
-- **Memories** shows the last character’s collection. Meet four Taipei locals to unlock illustrated scenes. Tap each picture to read a short journal entry. Existing culture cards count automatically. In the **Codex**, you can also visit the local or try their sound game.
+- **Memories** shows the last character’s collection. Collect seven illustrations through village conversations, story moments and mountain exploration. Tap each picture to read a short journal entry. Existing culture cards count automatically. In the **Codex**, you can also visit the local or try their sound game.
 - **Settings** controls music, sound effects and parry timing. Tap the game title or choose **Quests → Return to title** to return to the menu. Unfinished battles and trials restart.
 
 ### Casting after the tutorial
@@ -24,7 +26,7 @@ Open **Bag → Spellbook** or tap **Spellbook** in battle. Check which word brea
 
 Choose **SPELL**, enter the sounds of each syllable, then tap its tone. Use **ˉ** for an unmarked first tone and **˙** after a neutral syllable. The preview moves the dot to the front. Tap **Cast** when the word is complete. You can delete, clear or retry a typo without losing a turn. Parries start untimed.
 
-Check **Awards** for achievements. **Quests → Replay tutorial** lets you practice without changing your save. The Taipei Lantern Festival ends this chapter. You can keep exploring afterward.
+Check **Awards** for achievements. **Quests → Replay tutorial** lets you practice without changing your save. Practice ends at the chapter gate. To carry your choices through the festival, use an empty **New Game** slot. Returning players can visit **Places → Elephant Mountain** after beating the Wisp and replay the reunion from **Quests** after finishing Taipei. Find the mountain theme in **Codex → Music Box** after your first visit.
 
 ### Install and save
 
@@ -40,7 +42,7 @@ GitHub requires a sign-in to post. Reports and attachments are public. Crop out 
 
 ### 台灣玩家也歡迎試玩
 
-[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。點 Memories 可看最近使用角色的四張台北回憶插畫和短文。遊戲中點左上角標題可返回首頁。教學用英文和注音，買鞋並確認名字後，正式冒險預設為繁體中文加注音。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。可用繁體中文回報。若發現發音有問題，請附上注音符號、裝置和瀏覽器。若卡在任務，請描述最後按了什麼、原本預期會發生什麼。
+[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。點 Memories 可看最近使用角色的七張回憶插畫與短文的收集進度。遊戲中點左上角標題可返回首頁。教學用英文和注音，買鞋後和陳會長談話、取名，和村民道別。出村後預設顯示繁體中文加注音。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。可用繁體中文回報。若發現發音有問題，請附上注音符號、裝置和瀏覽器。若卡在任務，請描述最後按了什麼、原本預期會發生什麼。
 
 [回報錯誤](https://github.com/nychi520/formosa-quest-playtest/issues/new?template=bug.yml) · [提供建議](https://github.com/nychi520/formosa-quest-playtest/issues/new?template=feedback.yml) · [查看已回報的問題](https://github.com/nychi520/formosa-quest-playtest/issues)
 
