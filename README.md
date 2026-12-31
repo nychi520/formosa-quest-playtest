@@ -4,7 +4,7 @@
 
 Help Mei bring the lights back to Taipei’s night market. Learn the sounds of Taiwan Mandarin, cast spells with Zhuyin, and take on the Temple Lion. No Mandarin experience or game account needed.
 
-### Taipei playtest · v2.10.0
+### Taipei playtest · v2.11.0
 
 1. Choose **New Game** and an empty slot. Tell Mei why you want to travel and choose **Learn to walk**. The arrow keys light up on your first walk. Use them or tap the ground. Walk up to Mei under the gold **!** and tap **Talk**. Tap **Find** to walk to your current guide automatically. You can also pick a destination in **Places** or **Quests**.
 2. Tap each sound for a recording and a speaking tip. Let each clip finish or use **Play all**, then choose **Start trial**. In the spelling round, listen for a connected syllable or word. Tap **Replay** to hear it again. After each lesson, tap the speaker to hear the whole word.
@@ -13,6 +13,12 @@ Help Mei bring the lights back to Taipei’s night market. Learn the sounds of T
 5. Find Uncle Lin at the tea stand. Follow the marker between lessons to learn all **37 sounds** from four villagers. If you stop, **Continue** picks up your progress. After the last five sounds, put familiar sounds together to say “open the door.” Finish all nine trials and practice a word with tones.
 6. Meet Guildmaster Chen at the Dojo. Ask about the job or think it over. When you’re ready, choose your name and **Sign the register**. Visit Uncle Lin and Auntie Yu, then meet Mei at the east gate.
 7. Choose **Begin in English** or **Begin with Mandarin + Zhuyin**. Switch freely with **EN** or **注音**. Meet Ranger Lan, defeat the Lantern Wisp, explore Elephant Mountain and return for the Lantern Festival.
+
+### Try the voices
+
+Open **Settings** on the title screen or tap the **gear** while playing. Tap **Word voice** to switch between **System** and **Game audio**. Try ㄅㄚ and ㄎㄞ ㄇㄣˊ to compare. The note under the buttons tells you what played.
+
+**System** uses a Taiwan Mandarin voice offered by your browser when available. Some voices need a connection. If speech is unavailable, the game plays its saved recordings. **Game audio** prefers the original clips. The 37 individual Zhuyin sounds still use the same recordings in either mode.
 
 ### Your phrasebook
 
@@ -47,7 +53,7 @@ GitHub requires a sign-in to post. Reports and attachments are public. Crop out 
 
 ### 台灣玩家也歡迎試玩
 
-[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。首頁 Memories 會合併同一瀏覽器三個存檔的回憶照片。遊戲中可從右上角齒輪調整設定、手動儲存進度或回到首頁。序章選 Learn to walk，跟著發亮的方向鍵移動，走近村民再按 Talk。點每個注音可以看發音提示。拼讀時按 Replay 可以聽連讀的音節或整詞。學完九課共 37 個音、練習聲調後，到道館找陳會長加入公會，再跟村民道別。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。可用繁體中文回報。若發現發音有問題，請附上注音符號、裝置和瀏覽器。若卡在任務，請描述最後按了什麼、原本預期會發生什麼。
+[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。首頁 Memories 會合併同一瀏覽器三個存檔的回憶照片。遊戲中可從右上角齒輪調整設定、手動儲存進度或回到首頁。序章選 Learn to walk，跟著發亮的方向鍵移動，走近村民再按 Talk。點每個注音可以看發音提示。拼讀時按 Replay 可以聽連讀的音節或整詞。從 Settings 或齒輪點 Word voice（字詞朗讀），可切換系統台灣華語與遊戲錄音，並試聽「八」和「開門」。試聽按鈕下方會標示實際來源。學完九課共 37 個音、練習聲調後，到道館找陳會長加入公會，再跟村民道別。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。可用繁體中文回報。若發現發音有問題，請附上注音符號、裝置和瀏覽器。若卡在任務，請描述最後按了什麼、原本預期會發生什麼。
 
 [回報錯誤](https://github.com/nychi520/formosa-quest-playtest/issues/new?template=bug.yml) · [提供建議](https://github.com/nychi520/formosa-quest-playtest/issues/new?template=feedback.yml) · [查看已回報的問題](https://github.com/nychi520/formosa-quest-playtest/issues)
 
