@@ -4,15 +4,19 @@
 
 Help Mei bring the lights back to Taipei’s night market. Learn the sounds of Taiwan Mandarin, cast spells with Zhuyin, and take on the Temple Lion. No Mandarin experience or game account needed.
 
-### Taipei playtest · v2.8.0
+### Taipei playtest · v2.9.0
 
-1. Choose **New Game** and an empty slot. Tell Mei why you want to travel and choose **Learn to walk**. Follow the glowing arrows or tap the ground. Walk up to Mei under the gold **!** and tap **Talk**. **Places** and **Quests** show directions during the prologue.
+1. Choose **New Game** and an empty slot. Tell Mei why you want to travel and choose **Learn to walk**. The arrow keys light up on your first walk. Use them or tap the ground. Walk up to Mei under the gold **!** and tap **Talk**. Tap **Find** to walk to your current guide automatically. You can also pick a destination in **Places** or **Quests**.
 2. Tap each sound for a recording and a speaking tip. Let each clip finish or use **Play all**, then choose **Start trial**. After each lesson, tap the speaker to hear the whole word.
-3. Choose **Show Mei → Protect the market!** In battle, choose **SPELL** and tap ㄅ and ㄚ. Check your rewards before you confirm. Find your new music in **Codex → Music Box**.
-4. Walk to the Weapon Shop and tap **Enter**. Walk up to the counter and tap **Talk**. Ask Kai about your first weapon. Choose **See the price**, then **Buy & Equip**. Walk to the door and tap **Exit**.
-5. Find Uncle Lin at the tea stand. Follow the marker between lessons to learn all **37 sounds** from four villagers. If you stop, **Continue** picks up your progress. Finish all nine trials and practice a spell with tones.
+3. Choose **Show Mei → Protect the market!** In battle, choose **SPELL** and tap ㄅ and ㄚ to cast the word you just learned, “eight.” Check your rewards before you confirm. Find your new music in **Codex → Music Box**.
+4. Walk to the Weapon Shop and tap **Enter**. Walk up to the counter and tap **Talk**. Ask Kai about your first weapon. Choose **See the price**. Tap the speaker beside **I’ll take this one.** to practice before paying. You can say **No, thanks.** and come back. Choose **Buy & Equip** to pay. Walk to the door and tap **Exit**.
+5. Find Uncle Lin at the tea stand. Follow the marker between lessons to learn all **37 sounds** from four villagers. If you stop, **Continue** picks up your progress. After the last five sounds, put familiar sounds together to say “open the door.” Finish all nine trials and practice a word with tones.
 6. Meet Guildmaster Chen at the Dojo. Ask about the job or think it over. When you’re ready, choose your name and **Sign the register**. Visit Uncle Lin and Auntie Yu, then meet Mei at the east gate.
-7. Choose **Begin in English** or **Begin with Mandarin + Zhuyin**. Switch freely with **EN** or **注音**. Defeat the Lantern Wisp, explore Elephant Mountain and return for the Lantern Festival.
+7. Choose **Begin in English** or **Begin with Mandarin + Zhuyin**. Switch freely with **EN** or **注音**. Meet Ranger Lan, defeat the Lantern Wisp, explore Elephant Mountain and return for the Lantern Festival.
+
+### Your phrasebook
+
+Each new expression gets an unlock card. Open **Codex → Phrasebook** to revisit up to 20 phrases in **Shopping**, **Greetings** and **Directions**. Tap **Replay** or **Slow replay** to hear a whole line. At the shop, try the two shorter recordings under each line to practice asking a price, buying something or saying no politely.
 
 ### Title screen and memories
 
@@ -23,7 +27,7 @@ Help Mei bring the lights back to Taipei’s night market. Learn the sounds of T
 
 ### Casting after the tutorial
 
-Open **Bag → Spellbook** or tap **Spellbook** in battle. Check which word breaks the shield and listen to it. The book only lists spells you know. Closing it keeps your place.
+Open **Bag → Spellbook** or tap **Spellbook** in battle. Look up a word, check its meaning and listen to it. Any word in the book can deal damage. All beginner words work the same way. Closing it keeps your place.
 
 Choose **SPELL**, enter the sounds of each syllable, then tap its tone. Use **ˉ** for an unmarked first tone and **˙** after a neutral syllable. The preview moves the dot to the front. Tap **Cast** when the word is complete. You can delete, clear or retry a typo without losing a turn. Parries start untimed.
 
