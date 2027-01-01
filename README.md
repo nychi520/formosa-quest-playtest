@@ -4,7 +4,7 @@
 
 Help Mei bring the lights back to Taipei’s night market. Learn the sounds of Taiwan Mandarin, cast spells with Zhuyin, and take on the Temple Lion. No Mandarin experience or game account needed.
 
-### Taipei playtest · v2.13.1
+### Taipei playtest · v2.13.2
 
 1. Choose **New Game** and an empty slot. Tell Mei why you want to travel and choose **Learn to walk**. The arrow keys light up on your first walk. Use them or tap the ground. Walk up to Mei under the gold **!** and tap **Talk**. Tap **Find** to walk to your current guide automatically. You can also pick a destination in **Places** or **Quests**.
 2. Tap each sound for a recording and a speaking tip. Let each clip finish or use **Play all**, then tap **Make words**. Try ㄅ or ㄆ with ㄚ or ㄛ. Tap **Start trial** whenever you’re ready. In the spelling round, listen for a connected syllable or word. Tap **Replay** to hear it again. After each lesson, tap the speaker to hear the whole word.
@@ -18,7 +18,7 @@ Help Mei bring the lights back to Taipei’s night market. Learn the sounds of T
 
 Open **Vocabulary** without loading a character. Tap any unlocked word to hear it. You can collect 74 words, phrases and phrase parts across all three slots on this device. Replacing a character keeps these unlocks. Clearing site data removes them.
 
-The 37 individual Zhuyin sounds keep their original recordings. For words like ㄅㄚ (eight), the game sends the whole word to a **Taiwan Mandarin** system voice. There is no voice selector or recorded word fallback. If your browser can't access a Taiwan voice, open **Voice setup** in Vocabulary or Settings. Download a Taiwan voice in your device settings if available, then tap the word again.
+The 37 individual Zhuyin sounds keep their original recordings. For words like ㄅㄚ (eight), the game reads the whole word using a **Mandarin** voice available to your browser. Open **Settings → Voice setup → Check again** to see the detected voice. On iPhone, look under **Settings → Accessibility → Read & Speak (or Spoken Content) → Voices → Chinese → Mandarin → Voice**. After downloading a Mandarin voice, reopen the game and tap a word in **Vocabulary**. The voice in Safari may differ from your iPhone setting.
 
 ### Your phrasebook
 
@@ -58,7 +58,7 @@ GitHub requires a sign-in to post. Reports and attachments are public. Crop out 
 
 ### 台灣玩家也歡迎試玩
 
-[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。首頁 Memories 會合併同一瀏覽器三個存檔的回憶照片。遊戲中可從右上角齒輪調整設定、手動儲存進度或回到首頁。序章選 Learn to walk，跟著發亮的方向鍵移動，走近村民再按 Talk。點每個注音可以看發音提示。拼讀時按 Replay 可以聽連讀的音節或整詞。聽完單音後按 Make words 自由拼字，再按 Start trial。首頁 Vocabulary 可跨三格存檔收藏 74 項詞彙和短句，直接點選即可重聽。字詞只用系統台灣華語，37 個注音單音沿用原錄音。若無法朗讀，請查看 Voice setup，在裝置設定中安裝台灣華語後再點一次詞彙。學完九課共 37 個音、點亮五盞聲調燈並完成四招實戰練習後，到道館找陳會長加入公會，再跟村民道別。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。遇到想複習的詞，可以在魔法書找「學習經驗值」，再戰時拼出或說出就能補領。每場可扔兩次拖鞋，戰後 HP 和 SP 自動補滿。開口說是選用功能，辨識不成功不扣資源。瀏覽器可能把語音送到語音服務，遊戲不保存錄音，也不評聲調。
+[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。首頁 Memories 會合併同一瀏覽器三個存檔的回憶照片。遊戲中可從右上角齒輪調整設定、手動儲存進度或回到首頁。序章選 Learn to walk，跟著發亮的方向鍵移動，走近村民再按 Talk。點每個注音可以看發音提示。拼讀時按 Replay 可以聽連讀的音節或整詞。聽完單音後按 Make words 自由拼字，再按 Start trial。首頁 Vocabulary 可跨三格存檔收藏 74 項詞彙和短句，直接點選即可重聽。字詞使用瀏覽器可用的系統華語聲音，支援不同地區的 Mandarin，37 個注音單音沿用原錄音。若無法朗讀，請到 Settings → Voice setup → Check again 查看偵測到的語音。若尚未安裝，請在裝置設定中下載 Mandarin 聲音，再重開遊戲，點詞彙重聽。學完九課共 37 個音、點亮五盞聲調燈並完成四招實戰練習後，到道館找陳會長加入公會，再跟村民道別。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。遇到想複習的詞，可以在魔法書找「學習經驗值」，再戰時拼出或說出就能補領。每場可扔兩次拖鞋，戰後 HP 和 SP 自動補滿。開口說是選用功能，辨識不成功不扣資源。瀏覽器可能把語音送到語音服務，遊戲不保存錄音，也不評聲調。
 
 可用繁體中文回報。若發現發音有問題，請附上注音符號、裝置和瀏覽器。若卡在任務，請描述最後按了什麼、原本預期會發生什麼。
 
