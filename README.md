@@ -4,21 +4,25 @@
 
 Help Mei bring the lights back to Taipei’s night market. Learn the sounds of Taiwan Mandarin, cast spells with Zhuyin, and take on the Temple Lion. No Mandarin experience or game account needed.
 
-### Taipei playtest · v2.13.4
+### Taipei playtest · v2.13.5
 
 1. Choose **New Game** and an empty slot. Tell Mei why you want to travel and choose **Learn to walk**. The arrow keys light up on your first walk. Use them or tap the ground. Walk up to Mei under the gold **!** and tap **Talk**. Tap **Find** to walk to your current guide automatically. You can also pick a destination in **Places** or **Quests**.
-2. Tap each sound for a recording and a speaking tip. Let each clip finish or use **Play all**, then tap **Make words**. Try ㄅ or ㄆ with ㄚ or ㄛ. Tap **Start trial** whenever you’re ready. In the spelling round, listen for a connected syllable or word. Tap **Replay** to hear it again. After each lesson, tap the speaker to hear the whole word.
+2. Tap each sound for a recording and a speaking tip. Tap each tile once or use **Play all**, then tap **Make words**. Try ㄅ or ㄆ with ㄚ or ㄛ. Tap **Start trial** whenever you’re ready. In the spelling round, listen for a connected syllable or word. Tap **Replay** to hear it again. After each lesson, tap the speaker to hear the whole word.
 3. Choose **Show Mei → Protect the market!** In battle, choose **SPELL** and tap ㄅ and ㄚ to cast the word you just learned, “eight.” Check your rewards before you confirm. Find your new music in **Codex → Music Box**.
 4. Walk to the Weapon Shop and tap **Enter**. Walk up to the counter and tap **Talk**. Ask Kai about your first weapon. Choose **See the price**. Tap the speaker beside **I’ll take this one.** to practice before paying. You can say **No, thanks.** and come back. Choose **Buy & Equip** to pay. Walk to the door and tap **Exit**.
-5. Find Uncle Lin at the tea stand. Follow the marker between lessons to learn all **37 sounds** from four villagers. If you stop, **Continue** picks up your progress. After all nine trials, practice a word with tones. Light five lanterns with Mei and try four moves before joining the Guild. When you throw a slipper, walk over to pick it up.
+5. Find Uncle Lin at the tea stand. Follow the marker between lessons to learn all **37 sounds** from four villagers. If you stop, **Continue** picks up your progress. Before lesson 2, light five lanterns with ㄅㄚ. Listen for the difference between eight, pull, hold, dad and the short final particle. In lessons 2–9, pick an initial, an ending and a tone. After all nine trials, practice casting and try four moves before joining the Guild. When you throw a slipper, walk over to pick it up.
 6. Meet Guildmaster Chen at the Dojo. Ask about the job or think it over. When you’re ready, choose your name and **Sign the register**. Visit Uncle Lin and Auntie Yu, then meet Mei at the east gate.
-7. Choose **Begin in English** or **Begin with Mandarin + Zhuyin**. Switch freely with **EN** or **注音**. Meet Ranger Lan, defeat the Lantern Wisp, explore Elephant Mountain and return for the Lantern Festival.
+7. Choose **Begin in English** or **Begin with Mandarin + Zhuyin**. Switch freely with **EN** or **注音**. Meet Ranger Lan, defeat the Lantern Wisp, explore Elephant Mountain and return for the Lantern Festival. Find the lost hiker by exploring on foot. After the festival, choose **Head home to rest** to finish Chapter 1.
+
+### Zhuyin Drop
+
+Choose **Zhuyin Drop** on the title screen. Clear falling blocks before a stack reaches the top. Easy uses single sounds. Normal shows Zhuyin. Hard asks you to spell from the characters. The two word modes draw from 63 words. Each mode keeps its own high score, separate from your adventure.
 
 ### Review words from the title screen
 
-Open **Vocabulary** without loading a character. Tap any unlocked word to hear it. You can collect 74 words, phrases and phrase parts across all three slots on this device. Replacing a character keeps these unlocks. Clearing site data removes them.
+Open **Vocabulary** without loading a character. Tap any unlocked word to hear it. You can collect 98 words, phrases and phrase parts across all three slots on this device. Replacing a character keeps these unlocks. Clearing site data removes them.
 
-**No voice setup is needed for Chapter 1.** A speaker recorded all 79 Taiwan Mandarin examples for words, phrases and combat practice. The 37 Zhuyin sounds keep their original recordings. To check playback, tap an unlocked word in **Vocabulary** and look for **Taiwan Mandarin · Recording**.
+**No voice setup is needed for Chapter 1.** A speaker recorded all 100 Taiwan Mandarin examples for words, phrases and combat practice. The 37 Zhuyin sounds keep their original recordings. To check playback, tap an unlocked word in **Vocabulary** and look for **Taiwan Mandarin · Recording**.
 
 Stay online during the first download. If a clip is missing, the game can use a Mandarin system voice. Reconnect and tap the word again to retry the download. **Settings → Backup voice settings → Check again** checks only the backup voice.
 
@@ -39,7 +43,7 @@ Open **Bag → Spellbook** or tap **Spellbook** in battle. Look up a word, check
 
 Choose **SPELL**, enter the sounds of each syllable, then tap its tone. Use **ˉ** for an unmarked first tone and **˙** after a neutral syllable. The preview moves the dot to the front. Tap **Cast** when the word is complete. You can delete, clear or retry a typo without losing a turn. Parries start untimed.
 
-In **Skills**, tap **Use** for a quick move. Throw a slipper up to twice per battle. A quick straight punch restores 1 SP and a quick defend restores 2 SP. Both keep your Tension unchanged. HP and SP refill after battle.
+In battle, open **Spellbook** for **Use** and **Speak**. Outside battle the book is for review. Throw a slipper up to twice per battle. A quick straight punch restores 1 SP and a quick defend restores 2 SP. Both keep your Tension unchanged. HP and SP refill after battle.
 
 - Spell a move for 25% extra damage. A typo costs no SP or turn.
 - On supported devices, choose **Speak → Start microphone** for one try. A match gives 50% extra damage. Misses cost nothing. Your browser may send audio to a speech service. The game keeps no recording and checks words only, without grading your tones. You can finish the whole chapter without a microphone.
@@ -49,7 +53,7 @@ Already left the village? Choose **Quests → Village practice** to learn missin
 ### Install and save
 
 - On iPhone or iPad, use **Safari → Share → Add to Home Screen**. Enable **Open as Web App** if shown. On Android, use **Chrome → ⋮ → Add to Home screen → Install**.
-- Progress saves on this device. The home screen app and browser may have separate saves. If you already play here, keep using the same browser or app. For an update, finish your battle, open the game online, then close all game windows and reopen it. Keep your site data.
+- Progress saves on this device. The home screen app and browser may have separate saves. If you already play here, keep using the same browser or app. For an update, finish your battle, open the game online, then close all game windows and reopen it. From v2.13.4, wait for the download before closing all windows. In v2.13.5 and later, tap **Update ready** when it appears. Keep your site data.
 - Music and SFX controls leave voice examples on. No microphone is needed.
 
 ### Tell us where you got stuck
@@ -60,7 +64,7 @@ GitHub requires a sign-in to post. Reports and attachments are public. Crop out 
 
 ### 台灣玩家也歡迎試玩
 
-[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。首頁 Memories 會合併同一瀏覽器三個存檔的回憶照片。選擇對話回覆後，角色才能取得村民的文化卡。每個角色有自己的圖鑑，已收藏的照片不會重複提示解鎖。遊戲中可從右上角齒輪調整設定、手動儲存進度或回到首頁。序章選 Learn to walk，跟著發亮的方向鍵移動，走近村民再按 Talk。點每個注音可以看發音提示。拼讀時按 Replay 可以聽連讀的音節或整詞。聽完單音後按 Make words 自由拼字，再按 Start trial。首頁 Vocabulary 可跨三格存檔收藏 74 項詞彙和短句，直接點選即可重聽。第一章已內建 79 段台灣華語真人錄音，37 個注音單音保留原錄音，免設定。第一次開啟請保持連線。若看到系統語音提示，連網後再點一次詞彙即可重試。Settings → Backup voice settings 只用來確認備用語音。學完九課共 37 個音、點亮五盞聲調燈並完成四招實戰練習後，到道館找陳會長加入公會，再跟村民道別。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。遇到想複習的詞，可以在魔法書找「學習經驗值」，再戰時拼出或說出就能補領。每場可扔兩次拖鞋，戰後 HP 和 SP 自動補滿。開口說是選用功能，辨識不成功不扣資源。瀏覽器可能把語音送到語音服務，遊戲不保存錄音，也不評聲調。
+[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。首頁 Zhuyin Drop 有三種難度，各自保存最高分，不影響主線。首頁 Memories 會合併同一瀏覽器三個存檔的回憶照片。選擇對話回覆後，角色才能取得村民的文化卡。每個角色有自己的圖鑑，已收藏的照片不會重複提示解鎖。遊戲中可從右上角齒輪調整設定、手動儲存進度或回到首頁。序章選 Learn to walk，跟著發亮的方向鍵移動，走近村民再按 Talk。點每個注音可以看發音提示。拼讀時按 Replay 可以聽連讀的音節或整詞。聽完單音後按 Make words 自由拼字，再按 Start trial。首頁 Vocabulary 可跨三格存檔收藏 98 項詞彙和短句，直接點選即可重聽。第一章已內建 100 段台灣華語真人錄音，37 個注音單音保留原錄音，免設定。第一次開啟請保持連線。若看到系統語音提示，連網後再點一次詞彙即可重試。Settings → Backup voice settings 只用來確認備用語音。第二課前用「八、拔、把、爸、吧」點亮五盞聲調燈，接著用聲母、韻母、聲調拼字。學完九課共 37 個音並完成四招實戰練習後，到道館找陳會長加入公會，再跟村民道別。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。遇到想複習的詞，可以在魔法書找「學習經驗值」，再戰時拼出或說出就能補領。每場可扔兩次拖鞋，戰後 HP 和 SP 自動補滿。開口說是選用功能，辨識不成功不扣資源。瀏覽器可能把語音送到語音服務，遊戲不保存錄音，也不評聲調。
 
 可用繁體中文回報。若發現發音有問題，請附上注音符號、裝置和瀏覽器。若卡在任務，請描述最後按了什麼、原本預期會發生什麼。
 
