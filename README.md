@@ -4,7 +4,7 @@
 
 Help Mei bring the lights back to Taipei’s night market. Learn the sounds of Taiwan Mandarin, cast spells with Zhuyin, and take on the Temple Lion. No Mandarin experience or game account needed.
 
-### Taipei playtest · v2.13.3
+### Taipei playtest · v2.13.4
 
 1. Choose **New Game** and an empty slot. Tell Mei why you want to travel and choose **Learn to walk**. The arrow keys light up on your first walk. Use them or tap the ground. Walk up to Mei under the gold **!** and tap **Talk**. Tap **Find** to walk to your current guide automatically. You can also pick a destination in **Places** or **Quests**.
 2. Tap each sound for a recording and a speaking tip. Let each clip finish or use **Play all**, then tap **Make words**. Try ㄅ or ㄆ with ㄚ or ㄛ. Tap **Start trial** whenever you’re ready. In the spelling round, listen for a connected syllable or word. Tap **Replay** to hear it again. After each lesson, tap the speaker to hear the whole word.
@@ -18,7 +18,7 @@ Help Mei bring the lights back to Taipei’s night market. Learn the sounds of T
 
 Open **Vocabulary** without loading a character. Tap any unlocked word to hear it. You can collect 74 words, phrases and phrase parts across all three slots on this device. Replacing a character keeps these unlocks. Clearing site data removes them.
 
-**No voice setup is needed for Chapter 1.** The game includes 79 Taiwan Mandarin clips for words, phrases and combat practice. The 37 Zhuyin sounds keep their original recordings. To check playback, tap an unlocked word in **Vocabulary** and look for **Taiwan Mandarin · Recording**.
+**No voice setup is needed for Chapter 1.** A speaker recorded all 79 Taiwan Mandarin examples for words, phrases and combat practice. The 37 Zhuyin sounds keep their original recordings. To check playback, tap an unlocked word in **Vocabulary** and look for **Taiwan Mandarin · Recording**.
 
 Stay online during the first download. If a clip is missing, the game can use a Mandarin system voice. Reconnect and tap the word again to retry the download. **Settings → Backup voice settings → Check again** checks only the backup voice.
 
@@ -30,7 +30,7 @@ Each new expression gets an unlock card. Open **Codex → Phrasebook** to revisi
 
 - **Continue** resumes your last character. **Load Game** lets you choose between three save slots. Your previous playtest save is in slot 1 on the same browser and device.
 - To replay from level 1, choose **New Game** and an empty slot. If all slots are full, replacing a character requires confirmation.
-- **Memories** combines pictures from all three slots on this device. Replacing a character keeps the pictures you’ve unlocked. Each character’s own quests and Codex stay separate. Collect seven illustrations through village conversations, story moments and mountain exploration. Tap each picture to read a short journal entry. Existing culture cards count automatically. In the **Codex**, you can also visit the local or try their sound game.
+- **Memories** combines pictures from all three slots on this device. Replacing a character keeps the pictures you’ve unlocked. Each character has a separate quest log and Codex. Choose a reply to earn a resident’s card. For example, ask Mei “What’s for dinner?” and read her answer. Each new picture is announced only once across all three slots. Collect seven illustrations through village conversations, story moments and mountain exploration. Tap each picture to read a short journal entry. Existing culture cards count automatically. In the **Codex**, you can also visit the local or try their sound game.
 - Tap the **gear** in the game to change music, sound effects or parry timing. Progress saves automatically. **Save progress** saves to the current slot. **Resume** keeps your place. **Return to title** lets you switch characters. Unfinished battles and trials restart after loading.
 
 ### Casting after the tutorial
@@ -60,7 +60,7 @@ GitHub requires a sign-in to post. Reports and attachments are public. Crop out 
 
 ### 台灣玩家也歡迎試玩
 
-[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。首頁 Memories 會合併同一瀏覽器三個存檔的回憶照片。遊戲中可從右上角齒輪調整設定、手動儲存進度或回到首頁。序章選 Learn to walk，跟著發亮的方向鍵移動，走近村民再按 Talk。點每個注音可以看發音提示。拼讀時按 Replay 可以聽連讀的音節或整詞。聽完單音後按 Make words 自由拼字，再按 Start trial。首頁 Vocabulary 可跨三格存檔收藏 74 項詞彙和短句，直接點選即可重聽。第一章已內建 79 個台灣華語音檔，37 個注音單音保留原錄音，免設定。第一次開啟請保持連線。若看到系統語音提示，連網後再點一次詞彙即可重試。Settings → Backup voice settings 只用來確認備用語音。學完九課共 37 個音、點亮五盞聲調燈並完成四招實戰練習後，到道館找陳會長加入公會，再跟村民道別。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。遇到想複習的詞，可以在魔法書找「學習經驗值」，再戰時拼出或說出就能補領。每場可扔兩次拖鞋，戰後 HP 和 SP 自動補滿。開口說是選用功能，辨識不成功不扣資源。瀏覽器可能把語音送到語音服務，遊戲不保存錄音，也不評聲調。
+[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。首頁 Memories 會合併同一瀏覽器三個存檔的回憶照片。選擇對話回覆後，角色才能取得村民的文化卡。每個角色有自己的圖鑑，已收藏的照片不會重複提示解鎖。遊戲中可從右上角齒輪調整設定、手動儲存進度或回到首頁。序章選 Learn to walk，跟著發亮的方向鍵移動，走近村民再按 Talk。點每個注音可以看發音提示。拼讀時按 Replay 可以聽連讀的音節或整詞。聽完單音後按 Make words 自由拼字，再按 Start trial。首頁 Vocabulary 可跨三格存檔收藏 74 項詞彙和短句，直接點選即可重聽。第一章已內建 79 段台灣華語真人錄音，37 個注音單音保留原錄音，免設定。第一次開啟請保持連線。若看到系統語音提示，連網後再點一次詞彙即可重試。Settings → Backup voice settings 只用來確認備用語音。學完九課共 37 個音、點亮五盞聲調燈並完成四招實戰練習後，到道館找陳會長加入公會，再跟村民道別。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。遇到想複習的詞，可以在魔法書找「學習經驗值」，再戰時拼出或說出就能補領。每場可扔兩次拖鞋，戰後 HP 和 SP 自動補滿。開口說是選用功能，辨識不成功不扣資源。瀏覽器可能把語音送到語音服務，遊戲不保存錄音，也不評聲調。
 
 可用繁體中文回報。若發現發音有問題，請附上注音符號、裝置和瀏覽器。若卡在任務，請描述最後按了什麼、原本預期會發生什麼。
 
