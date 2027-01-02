@@ -6,7 +6,7 @@ Help Mei bring the lights back to Taipei’s night market. Learn the sounds of T
 
 For feedback, open the **gear** in the game and scroll to **Game feedback**. Choose Threads or Instagram to reach **@nychi520**. GitHub reports are also welcome.
 
-### Taipei playtest · v2.13.12
+### Taipei playtest · v2.13.13
 
 1. Choose **New Game** and an empty slot. Tell Mei why you want to travel and choose **Learn to walk**. The arrow keys light up on your first walk. Use them or tap the ground. Walk up to Mei under the gold **!** and tap **Talk**. Tap **Find** to walk to your current guide automatically. You can also pick a destination in **Places** or **Quests**.
 2. Tap each sound for a recording and a speaking tip. Tap each tile once or use **Play all**, then tap **Make words**. Try ㄅ or ㄆ with ㄚ or ㄛ. Make every listed word to reveal **Start trial**. You can replay a completed lesson without rebuilding the list. In the spelling round, listen for a connected syllable or word. Tap **Replay** to hear it again. After each lesson, tap the speaker to hear the whole word.
@@ -17,6 +17,8 @@ For feedback, open the **gear** in the game and scroll to **Game feedback**. Cho
 7. Choose **Begin in English** or **Begin with Mandarin + Zhuyin**. Switch freely with **EN** or **注音**. At the trail entrance, choose **Ask for directions** with Ranger Lan. Follow her directions, defeat the Lantern Wisp, explore Elephant Mountain and return for the Lantern Festival. Find the lost hiker by exploring on foot. After the festival, choose **Head home to rest** to finish Chapter 1.
 
 ### Exploring Taipei
+
+Open **Quests** for clues to the tea tin and the riverside chest. Search on foot, then expand **Completed quests** to review finished errands. After the Sky Magpie battle, the summit marker disappears. You can still help the lost hiker.
 
 Open **Places** to pick a destination on the village map. Visit the temple to offer incense or toss moon blocks. After Chapter 1, look for the lost hiker on foot if the quest is still open. At home, tap the chair to sit or the bed to lie down. Leave Taro alone for a little while to see what the cat gets up to.
 
