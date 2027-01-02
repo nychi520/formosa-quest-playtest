@@ -6,7 +6,7 @@ Help Mei bring the lights back to Taipei’s night market. Learn the sounds of T
 
 For feedback, open the **gear** in the game and scroll to **Game feedback**. Choose Threads or Instagram to reach **@nychi520**. GitHub reports are also welcome.
 
-### Taipei playtest · v2.13.10
+### Taipei playtest · v2.13.11
 
 1. Choose **New Game** and an empty slot. Tell Mei why you want to travel and choose **Learn to walk**. The arrow keys light up on your first walk. Use them or tap the ground. Walk up to Mei under the gold **!** and tap **Talk**. Tap **Find** to walk to your current guide automatically. You can also pick a destination in **Places** or **Quests**.
 2. Tap each sound for a recording and a speaking tip. Tap each tile once or use **Play all**, then tap **Make words**. Try ㄅ or ㄆ with ㄚ or ㄛ. Tap **Start trial** whenever you’re ready. In the spelling round, listen for a connected syllable or word. Tap **Replay** to hear it again. After each lesson, tap the speaker to hear the whole word.
@@ -24,7 +24,7 @@ Memories and Vocabulary appear after your first unlock in each collection. Look 
 
 ### Zhuyin Drop
 
-Finish the prologue to unlock **Zhuyin Drop** on the title screen. Stage 1 uses single sounds. Complete Chapter 1 to unlock Stage 2. Choose Spelling for Zhuyin prompts or Challenge for characters alone. Clear falling blocks before a stack reaches the top. The two word modes draw from 63 words. Each mode keeps its own high score, separate from your adventure.
+Finish the prologue to unlock **Zhuyin Drop** on the title screen. Stage 1 uses single sounds. Complete Chapter 1 to unlock Stage 2 (Spelling with Zhuyin prompts). Stage 3 (Challenge with characters alone) unlocks after Chapter 2, which is not yet available. Clear falling blocks before a stack reaches the top. The two word modes draw from 63 words. Each mode keeps its own high score, separate from your adventure.
 
 ### Review words from the title screen
 
@@ -72,7 +72,7 @@ GitHub requires a sign-in to post. Reports and attachments are public. Crop out 
 
 ### 台灣玩家也歡迎試玩
 
-[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。序章結束後開放 Zhuyin Drop 單一注音，第一章完成後再開放注音拼詞和漢字挑戰，各自保存最高分。靠近微光可拾取道具，解鎖第一個成就後可查看公開與隱藏成就。慶典後能回家擺紀念品、看相簿。首頁 Memories 會合併同一瀏覽器三個存檔的回憶照片。選擇對話回覆後，角色才能取得村民的文化卡。每個角色有自己的圖鑑，已收藏的照片不會重複提示解鎖。遊戲中可從右上角齒輪調整設定、手動儲存進度或回到首頁。序章選 Learn to walk，跟著發亮的方向鍵移動，走近村民再按 Talk。點每個注音可以看發音提示。拼讀時按 Replay 可以聽連讀的音節或整詞。聽完單音後按 Make words 自由拼字，再按 Start trial。首頁 Vocabulary 可跨三格存檔收藏 98 項詞彙和短句，直接點選即可重聽。第一章已內建 100 段台灣華語真人錄音，37 個注音單音保留原錄音，免設定。第一次開啟請保持連線。若看到系統語音提示，連網後再點一次詞彙即可重試。Settings → Backup voice settings 只用來確認備用語音。第二課前跟著茶攤的林伯用「八、拔、把、爸、吧」點亮五盞聲調燈，接著用聲母、韻母、聲調拼字。學完九課共 37 個音並完成四招實戰練習後，防具店就會開門。可以先去找阿姨聽紅繩的故事，也可以直接到道館找陳會長加入公會，再跟村民道別。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。遇到想複習的詞，可以在魔法書找「學習經驗值」，再戰時拼出或說出就能補領。每場可扔兩次拖鞋，戰後 HP 和 SP 自動補滿。開口說是選用功能，辨識不成功不扣資源。瀏覽器可能把語音送到語音服務，遊戲不保存錄音，也不評聲調。
+[開啟遊戲](https://formosa-quest-lantern-trail.elvenloach8193.chatgpt.site/)，用注音拼出咒語、探索台北夜市。首頁選 New Game 和空格即可開新角色，舊進度留在第一格。序章結束後開放 Zhuyin Drop 單一注音，第一章完成後開放注音拼詞，第二章完成後才開放漢字挑戰（第二章尚未推出），各自保存最高分。靠近微光可拾取道具，解鎖第一個成就後可查看公開與隱藏成就。慶典後能回家擺紀念品、看相簿。首頁 Memories 會合併同一瀏覽器三個存檔的回憶照片。選擇對話回覆後，角色才能取得村民的文化卡。每個角色有自己的圖鑑，已收藏的照片不會重複提示解鎖。遊戲中可從右上角齒輪調整設定、手動儲存進度或回到首頁。序章選 Learn to walk，跟著發亮的方向鍵移動，走近村民再按 Talk。點每個注音可以看發音提示。拼讀時按 Replay 可以聽連讀的音節或整詞。聽完單音後按 Make words 自由拼字，再按 Start trial。首頁 Vocabulary 可跨三格存檔收藏 98 項詞彙和短句，直接點選即可重聽。第一章已內建 100 段台灣華語真人錄音，37 個注音單音保留原錄音，免設定。第一次開啟請保持連線。若看到系統語音提示，連網後再點一次詞彙即可重試。Settings → Backup voice settings 只用來確認備用語音。第二課前跟著茶攤的林伯用「八、拔、把、爸、吧」點亮五盞聲調燈，接著用聲母、韻母、聲調拼字。學完九課共 37 個音並完成四招實戰練習後，防具店就會開門。可以先去找阿嘉聽紅繩的故事，也可以直接到道館找陳會長加入公會，再跟村民道別。出村時可選英文或繁體中文加注音，已出村的玩家可從「任務 → 回村練習」補學。打敗燈籠精後可到象山聽音找路。點 EN 查看英文，點「注音」切回。戰鬥時可開魔法書，每個音節都要按聲調，一聲按 ˉ，輕聲按 ˙。遇到想複習的詞，可以在魔法書找「學習經驗值」，再戰時拼出或說出就能補領。每場可扔兩次拖鞋，戰後 HP 和 SP 自動補滿。開口說是選用功能，辨識不成功不扣資源。瀏覽器可能把語音送到語音服務，遊戲不保存錄音，也不評聲調。
 
 可用繁體中文回報。點遊戲內齒輪，滑到「遊戲回饋」，可透過 Threads 或 Instagram 聯絡 @nychi520。若發現發音有問題，請附上注音符號、裝置和瀏覽器。若卡在任務，請描述最後按了什麼、原本預期會發生什麼。
 
