@@ -6,17 +6,19 @@ Help Mei bring the lights back to Taipei’s night market. Learn the sounds of T
 
 For feedback, open the **gear** in the game and scroll to **Game feedback**. Choose Threads or Instagram to reach **@nychi520**. GitHub reports are also welcome.
 
-### Taipei playtest · v2.13.9
+### Taipei playtest · v2.13.10
 
 1. Choose **New Game** and an empty slot. Tell Mei why you want to travel and choose **Learn to walk**. The arrow keys light up on your first walk. Use them or tap the ground. Walk up to Mei under the gold **!** and tap **Talk**. Tap **Find** to walk to your current guide automatically. You can also pick a destination in **Places** or **Quests**.
 2. Tap each sound for a recording and a speaking tip. Tap each tile once or use **Play all**, then tap **Make words**. Try ㄅ or ㄆ with ㄚ or ㄛ. Tap **Start trial** whenever you’re ready. In the spelling round, listen for a connected syllable or word. Tap **Replay** to hear it again. After each lesson, tap the speaker to hear the whole word.
 3. Choose **Show Mei → Protect the market!** In battle, choose **SPELL** and tap ㄅ and ㄚ to cast the word you just learned, “eight.” Check your rewards before you confirm. Find your new music in **Codex → Music Box**.
 4. Walk to the Weapon Shop and tap **Enter**. Walk up to the counter and tap **Talk**. Ask Kai about your first weapon. Choose **See the price**. Tap the speaker beside **I’ll take this one.** to practice before paying. You can say **No, thanks.** and come back. Choose **Buy & Equip** to pay. Walk to the door and tap **Exit**.
 5. Find Uncle Lin at the tea stand. Follow the marker between lessons to learn all **37 sounds** from four villagers. If you stop, **Continue** picks up your progress. Before lesson 2, Uncle Lin teaches you the five tones of ㄅㄚ. Light one lantern for each tone. Listen for the difference between eight, pull, hold, dad and the short final particle. In lessons 2–9, pick an initial, an ending and a tone. After all nine trials, practice casting and try four moves before joining the Guild. When you throw a slipper, walk over to pick it up.
-6. After all 37 sounds and field practice, choose **Visit Auntie Yu** to hear the story behind the red cord at the Armor Shop. You can buy gear or leave without spending anything. You can also go straight to the Dojo. Meet Guildmaster Chen there. Ask about the job or think it over. When you’re ready, choose your name and **Sign the register**. Visit Uncle Lin and Auntie Yu, then meet Mei at the east gate.
+6. After all 37 sounds and field practice, choose **Visit Jia** to hear the story behind the red cord at the Armor Shop. You can buy gear or leave without spending anything. You can also go straight to the Dojo. Meet Guildmaster Chen there. Ask about the job or think it over. When you’re ready, choose your name and **Sign the register**. Visit Uncle Lin and Auntie Yu, then meet Mei at the east gate.
 7. Choose **Begin in English** or **Begin with Mandarin + Zhuyin**. Switch freely with **EN** or **注音**. At the trail entrance, choose **Ask for directions** with Ranger Lan. Follow her directions, defeat the Lantern Wisp, explore Elephant Mountain and return for the Lantern Festival. Find the lost hiker by exploring on foot. After the festival, choose **Head home to rest** to finish Chapter 1.
 
 ### Exploring Taipei
+
+Open **Places** to pick a destination on the village map. Visit the temple to offer incense or toss moon blocks. After Chapter 1, look for the lost hiker on foot if the quest is still open. At home, tap the chair to sit or the bed to lie down. Leave Taro alone for a little while to see what the cat gets up to.
 
 Memories and Vocabulary appear after your first unlock in each collection. Look for a small glint as you walk. Tap it or use **Pick up**. Open **Awards** after earning a trophy to see public goals and secret achievements. Gold markers guide the story. Teal markers offer side quests and a check means you can report back. After the festival, look around your home, place keepsakes, browse photos and take Taro for a walk if the cat has joined you.
 
